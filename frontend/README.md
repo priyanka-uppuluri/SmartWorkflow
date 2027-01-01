@@ -1,0 +1,1 @@
+SmartWorkflow React frontend application.
