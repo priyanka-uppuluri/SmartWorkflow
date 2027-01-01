@@ -1,0 +1,150 @@
+.smart-priority-container {
+  display: flex;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.smart-priority-container .sidebar {
+  width: 240px;
+  background: #1e293b;
+  color: white;
+  padding: 25px 18px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.smart-priority-container .sidebar h2 {
+  margin-bottom: 35px;
+  font-size: 23px;
+}
+
+.smart-priority-container .sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.smart-priority-container .sidebar nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  color: #cbd5e1;
+  text-decoration: none;
+  border-radius: 7px;
+  transition: 0.2s;
+}
+
+.smart-priority-container .sidebar nav a:hover,
+.smart-priority-container .sidebar nav a.active {
+  background: #334155;
+  color: white;
+}
+
+.smart-priority-container .logout-button {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 7px;
+  background: #dc2626;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* Main content */
+.smart-priority-main {
+  flex: 1;
+  padding: 35px;
+  min-width: 0;
+}
+
+.smart-priority-main header h1 {
+  margin: 0 0 10px;
+  color: #1e293b;
+  font-size: 30px;
+}
+
+.smart-priority-main header p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.refresh-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.refresh-button:hover {
+  background: #1d4ed8;
+}
+
+.refresh-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Priority cards */
+.priority-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.priority-card {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.priority-card h3 {
+  color: #1e293b;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.priority-card p {
+  color: #475569;
+  margin: 12px 0;
+}
+
+.priority-error {
+  color: #dc2626;
+  font-weight: 500;
+}
+
+/* Mobile responsive */
+@media (max-width: 700px) {
+  .smart-priority-container {
+    flex-direction: column;
+  }
+
+  .smart-priority-container .sidebar {
+    width: 100%;
+  }
+
+  .smart-priority-main {
+    padding: 22px;
+  }
+
+  .smart-priority-container .sidebar nav {
+    gap: 5px;
+  }
+}
